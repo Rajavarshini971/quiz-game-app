@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-config" content="none">
+    <meta name="msapplication-TileColor" content="#667eea">
+    <meta name="theme-color" content="#667eea">
+    <title>Quiz Master - Your Results</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Edge-specific compatibility -->
+    <script>
+        // Force Edge to use latest rendering engine
+        if (navigator.userAgent.indexOf('Edge') !== -1) {
+            document.documentElement.classList.add('edge-browser');
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="score-card">
+            <div class="score-header">
+                <h2>Your Results</h2>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="scorePercentage">0%</span>
+                    </div>
+                    <p id="scoreText">Score: <span id="correctAnswers">0</span>/10</p>
+                </div>
+            </div>
+            <div class="performance-feedback">
+                <div id="performanceIcon" class="performance-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3 id="performanceTitle">Performance</h3>
+                <p id="performanceMessage">Great job!</p>
+            </div>
+            <div class="chart-container">
+                <canvas id="scoreChart"></canvas>
+            </div>
+            <button id="viewSummaryBtn" class="btn-primary">
+                <i class="fas fa-list"></i>
+                View Summary
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/score.js"></script>
+</body>
+
+</html>

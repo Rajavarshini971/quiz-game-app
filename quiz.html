@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-config" content="none">
+    <meta name="msapplication-TileColor" content="#667eea">
+    <meta name="theme-color" content="#667eea">
+    <title>Quiz Master - Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Edge-specific compatibility -->
+    <script>
+        // Force Edge to use latest rendering engine
+        if (navigator.userAgent.indexOf('Edge') !== -1) {
+            document.documentElement.classList.add('edge-browser');
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="quiz-header">
+            <div class="progress-info">
+                <span id="questionNumber">Question 1 of 10</span>
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+            <div class="timer-container">
+                <div class="timer">
+                    <i class="fas fa-clock"></i>
+                    <span id="timer">30</span>
+                </div>
+            </div>
+        </div>
+        <div class="question-card">
+            <h2 id="questionText">Loading question...</h2>
+            <div class="options-container" id="optionsContainer">
+                <!-- Options will be populated here -->
+            </div>
+            <div class="quiz-controls">
+                <button id="nextBtn" class="btn-primary" disabled>
+                    Next Question
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>

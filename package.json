@@ -1,0 +1,39 @@
+{
+    "name": "quiz-master",
+    "version": "1.0.0",
+    "description": "Interactive Quiz Game with multiple categories",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "npx http-server -p 8000 -o -c-1",
+        "serve": "python -m http.server 8000",
+        "live": "npx live-server --port=8000 --open=/index.html"
+    },
+    "keywords": [
+        "quiz",
+        "game",
+        "education",
+        "interactive",
+        "html5",
+        "css3",
+        "javascript"
+    ],
+    "author": "Quiz Master Team",
+    "license": "MIT",
+    "dependencies": {},
+    "devDependencies": {
+        "http-server": "^14.1.1",
+        "live-server": "^1.2.2"
+    },
+    "engines": {
+        "node": ">=12.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/quiz-master.git"
+    },
+    "bugs": {
+        "url": "https://github.com/yourusername/quiz-master/issues"
+    },
+    "homepage": "https://github.com/yourusername/quiz-master#readme"
+}

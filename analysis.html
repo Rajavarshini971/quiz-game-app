@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-config" content="none">
+    <meta name="msapplication-TileColor" content="#667eea">
+    <meta name="theme-color" content="#667eea">
+    <title>Quiz Master - Analyzing Results</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Edge-specific compatibility -->
+    <script>
+        // Force Edge to use latest rendering engine
+        if (navigator.userAgent.indexOf('Edge') !== -1) {
+            document.documentElement.classList.add('edge-browser');
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="analysis-card">
+            <div class="analysis-animation">
+                <div class="analysis-spinner"></div>
+            </div>
+            <h2>Analyzing Results...</h2>
+            <div class="progress-container">
+                <div class="analysis-progress">
+                    <div id="analysisProgressFill"></div>
+                </div>
+                <span id="analysisProgressText">0%</span>
+            </div>
+            <p>Calculating your performance...</p>
+        </div>
+    </div>
+
+    <script src="js/analysis.js"></script>
+</body>
+
+</html>

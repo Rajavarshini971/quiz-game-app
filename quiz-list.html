@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-config" content="none">
+    <meta name="msapplication-TileColor" content="#667eea">
+    <meta name="theme-color" content="#667eea">
+    <title>Quiz Master - Choose Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Edge-specific compatibility -->
+    <script>
+        // Force Edge to use latest rendering engine
+        if (navigator.userAgent.indexOf('Edge') !== -1) {
+            document.documentElement.classList.add('edge-browser');
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="quiz-list-card">
+            <div class="header">
+                <h1>Choose Your Quiz</h1>
+                <p>Welcome, <span id="playerName"></span>!</p>
+            </div>
+            <div class="quiz-grid">
+                <div class="quiz-card" data-quiz="general">
+                    <div class="quiz-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>General Knowledge</h3>
+                    <p>Test your knowledge about the world</p>
+                    <div class="difficulty">
+                        <span class="difficulty-dot active"></span>
+                        <span class="difficulty-dot active"></span>
+                        <span class="difficulty-dot"></span>
+                    </div>
+                </div>
+                <div class="quiz-card" data-quiz="math">
+                    <div class="quiz-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Math Quiz</h3>
+                    <p>Challenge your mathematical skills</p>
+                    <div class="difficulty">
+                        <span class="difficulty-dot active"></span>
+                        <span class="difficulty-dot active"></span>
+                        <span class="difficulty-dot active"></span>
+                    </div>
+                </div>
+                <div class="quiz-card" data-quiz="flags">
+                    <div class="quiz-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3>Guess the Flag</h3>
+                    <p>Identify countries by their flags</p>
+                    <div class="difficulty">
+                        <span class="difficulty-dot active"></span>
+                        <span class="difficulty-dot"></span>
+                        <span class="difficulty-dot"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/quiz-list.js"></script>
+</body>
+
+</html>
